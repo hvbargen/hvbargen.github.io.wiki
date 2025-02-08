@@ -26,10 +26,15 @@ Languages that I know more or less, in order of appearance:
 * PL/1
 * REXX
 * ISPF (a very sophisticated integrated development environment at that time)
+* Eiffel
+* SML
+* Pari/GP
+* MuPad
 * PL/SQL
 * Oracle Forms & Reports
 * VBA
 * Java
+* ECMAScript / Javascript
 
 2000s
 
@@ -52,5 +57,6 @@ And some languages which I only read about (often quite a lot), but didn't actua
 * Odin
 * C#
 * Rust
+* TypeScript
 
 Maybe I forgot something.
