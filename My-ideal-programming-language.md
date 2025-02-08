@@ -39,7 +39,8 @@ Languages that I know more or less, in order of appearance:
 2010s and later
 
 * Lego-like languages whose names I forgot
-* GDScript (part of the Godot Game engine) 
+* GDScript (part of the Godot Game engine)
+* Lua
 * Zig
 
 And some languages which I only read about (often quite a lot), but didn't actually ever use:
