@@ -34,6 +34,7 @@ Languages that I know more or less, in order of appearance:
 2000s
 
 * Python
+* Perl
 
 2010s and later
 
@@ -43,6 +44,8 @@ Languages that I know more or less, in order of appearance:
 
 And some languages which I only read about (often quite a lot), but didn't actually ever use:
 
+* Kotlin
+* Ruby
 * Nim
 * V
 * Odin
