@@ -1,0 +1,52 @@
+My favorite programming language is Python, since I first discovered it 20 years ago or so.
+
+But Python is not perfect.
+There are some things which I don't quite like about it, and other languages offer some cool features I'd like to see as well.
+
+Still, I haven't found a different language which I prefer over Python.
+
+Languages that I know more or less, in order of appearance:
+
+80s
+
+* Basic (generally)
+* Sinclair Basic (ZX Spectrum)
+* Z80 Assembler
+* Forth
+* Beta Basic (ZX Spectrum)
+* Pascal
+* Logo
+* C
+
+90s
+
+* C++ (Borland Turbo C++)
+* Cobol
+* SQL (though this is not an allround language)
+* PL/1
+* REXX
+* ISPF (a very sophisticated integrated development environment at that time)
+* PL/SQL
+* Oracle Forms & Reports
+* VBA
+* Java
+
+2000s
+
+* Python
+
+2010s and later
+
+* Lego-like languages whose names I forgot
+* GDScript (part of the Godot Game engine) 
+* Zig
+
+And some languages which I only read about (often quite a lot), but didn't actually ever use:
+
+* Nim
+* V
+* Odin
+* C#
+* Rust
+
+Maybe I forgot something.
