@@ -58,5 +58,7 @@ And some languages which I only read about (often quite a lot), but didn't actua
 * C#
 * Rust
 * TypeScript
+* Go
+* Ada
 
 Maybe I forgot something.
