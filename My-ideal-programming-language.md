@@ -35,6 +35,7 @@ Languages that I know more or less, in order of appearance:
 * VBA
 * Java
 * ECMAScript / Javascript
+* Perl
 
 2000s
 
